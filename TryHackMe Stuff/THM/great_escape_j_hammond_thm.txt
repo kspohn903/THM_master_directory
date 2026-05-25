@@ -1,0 +1,16 @@
+THM The Great Escape J. Hammond:
+* Flag 1: THM{b801135794bf1ed3a2aafaa44c2e5ad4} 
+- "curl --head http://[Attack_IPv4_Address]/api/fl46" 
+- Video Timestamp = 1:42:47
+* Flag 2: THM{0cb4b947043cb5c0486a454b75a10876}
+ - diff --git a/dev-note.txt b/dev-note.txt 
+ - ...  ...   a/flag.txt     b/flag.txt    
+ - Video Timestamp = 1:06:36
+ 
+* Flag 3: THM{c62517c0cad93ac93a92b1315a32d734}
+- Docker GTFOBins Exploit to root in container, then find /root/flag.txt and cat/ dump it...
+- 
+* After 5 million years of J. Hammond enumerating using Hydra, Gobuster, DirBuster, Hydra, cURL, Git Commands, Web Fuzzing techniques across the entire Front-End, and Linu SSH console 
+  network environment and much, much more... 
+* The above flags were yielded across the AttackBox, and there was much rejoicing. It was Bastille Day for the French nation ...
+  

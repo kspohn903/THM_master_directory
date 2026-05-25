@@ -1,0 +1,4 @@
+THM_Jellyfish: 
+
+Flag1: THM{MjBkOTMyZDfzNGZmOGI0Y2I5NTljNGNl}
+Root: THM{YjMyZTkwYzZhM2U5MGEzZDU2MDc1NTMx}

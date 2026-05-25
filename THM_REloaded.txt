@@ -1,0 +1,8 @@
+REloaded: TryHackMe: 
+GitHub Write Up: https://gist.github.com/isira-adithya/8ab4a2d6374708418cef7c2b10b8de56
+
+Level 0. strings Level-0.exe | grep -E '.{10,100}'
+Level 1. i. strings Level-1.exe | grep -E '.{10,100}'
+            Ghidra Decomp: "Thats ur lucky number!!!"
+            RClick -> References -> Show References To  
+Level 2.  

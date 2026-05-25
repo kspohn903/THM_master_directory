@@ -1,0 +1,13 @@
+Psycho Break THM: 
+
+-------------------------------------------------------------------------------------
+
+ssh kidman@<Attack_IPv4>
+Password: KIDMANSPASSWORDISSOSTRANGE
+
+------------------------ .readThis.txt ----------------------------------------------
+From Kidman:
+
+The thing I am about to tell so is top secret. No one doesn't know about this. 
+It's the Ruvik's eye. No one can hide away from it. But I can tell you one thing 
+search for the string *the_eye_of_ruvik* . You got to help Sebastian defeat Ruvik ...

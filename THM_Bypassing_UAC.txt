@@ -1,0 +1,8 @@
+Bypassing UAC:
+
+https://www.youtube.com/playlist?list=PLF9HLVRKhzL7DQtBPOPSVez7SDdEQBvDh
+YouTube THM_Playlist of WalkThroughs/ Flags: 
+
+Task 4: THM{AUTOELEVATE4THEW1N}
+Task 5: THM{AV_UAC_BYPASS_4_ALL}
+Task 6: THM{SCHEDULED_TASKS_AND_ENVIRONMENT_VARS}

@@ -1,0 +1,78 @@
+CCT2019:
+
+------------------------------------------------------------------------
+Task 3:
+
+Source: https://medium.com/@vostiar.patrik/tryhackme-cct2019-21b80b5a609a
+---------------------------------------------------------------------------
+
+0ni0n_0f_0bfu5c@ti0n
+
+binwalk enigma.jpeg
+
+dd skip=29202 if=./enigma.jpeg of=./fakeflag.zip bs=1
+file fakeflag.zip
+shasum fakeflag.zip 
+
+zip2john fakeflag.zip > fakeflag_pass.txt
+
+sudo stegseek enigma.jpeg /media/sf_wordlist/weakpass_3a.txt
+
+------------------------------------------------------
+passphrase: "Z10N0101"
+original_filename: "archive.zip"
+extracted_fileName: "enigma.jpeg.out"
+
+----------------------------------------------------
+
+file enigma.jpeg.out
+shasum enigma.jpeg.out
+unzip -l enigma.jpeg.out
+
+unzip second_zip.zip -p="0ni0n_0f_0bfu5c@ti0n"
+
+---------------------------------------------
+extracting: cipher.txt
+inflating: config.txt
+extracting: flag.zip
+---------------------------------------------
+
+file flag.zip
+cat cipher.txt; 
+"FSXL PXTH EKYT DJXS PYMO JLAY VPRP VO" || 
+"JHSL PGLW YSQO DQVL PFAO TPCY KPUD TF"
+   
+config.txt: "C. G. 6. 7. 8. AMTU RING AM BY CH DR EL FX GO IV JN KU PS QT WZ"
+TEXT_2_USE:"JHSL PGLW YSQO DQVL PFAO TPCY KPUD TF"
+- Translation: 
+ 
+--------------------------------------------------------------------------
+"{ 
+'Model: "Enigma M4'('Shark')",
+'Reflector':'UKW C Thin',
+'Config': {
+ 'Rotor 1': ['Gamma', 'A','R'], 
+ 'Rotor 2': ['VI','M','I'], 
+ 'Rotor 3': ['VII','T','N'], 
+ 'Rotor 4': ['VIII','U','G'], 
+ 'Plugboard': 'AM BY CH DR EL FX GO IV JN KU PS QT WZ' 
+ },
+ "Cipher Text": ["JHSL PGLW YSQO DQVL PFAO TPCY KPUD TF",
+                 "FSXL PXTH EKYT DJXS PYMO JLAY VPRP VO"] 
+ "Translated Text": ["ctff oren sics isno trea lfor ensi cs",
+                     "voqf opza hfev ixlt tixa yqjr rnhe sn"]
+}" 
+# Use ["Cipher Text", "Translated Text"][0] as default. Else, Backup cipher CCT2019 default THM 
+
+--------------------------------------------------------------------------
+
+unzip flag.zip
+password: "enigma-Machine-Translated-String_HERE"
+
+cat flag.txt
+CCT{}
+
+----------------------------------------------------------------------------
+--------------------------------- END OF TASK 3-----------------------------
+---------------------------------------------------------------------------
+--------------------------------------------------------------------------

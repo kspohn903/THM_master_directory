@@ -1,0 +1,93 @@
+R.Evil Biohazard THM:
+ 
+1.emblem{fec832623ea498e20bf4fe1821d58727}
+2. lock_pick{037b35e2ff90916a9abf99129c8e1837}
+
+3. 
+i. Location:
+/diningRoom/
+/teaRoom/
+/artRoom/
+/barRoom/
+/diningRoom2F/
+/tigerStatusRoom/
+/galleryRoom/
+/studyRoom/
+/armorRoom/
+/attic/
+
+ii. -> /barRoom/
+- music_sheet{362d72deaf65f5bdc63daece6a1f676e}
+
+4. Nothing Happen
+- i. gold_emblem{58a8c41a9d08b8a4e38d02a4d7ff4843}
+- ii. rebecca by inspecting page source.
+
+5. ./diningRoom/sapphire.html  
+
+blue_jewel{e1d457e96cac640f863ec7bc475d48aa}
+
+6. i.
+crest 1:
+S0pXRkVVS0pKQkxIVVdTWUpFM0VTUlk9
+Hint 1: Crest 1 has been encoded twice
+Hint 2: Crest 1 contanis 14 letters
+Note: You need to collect all 4 crests, combine and decode to reavel another path
+The combination should be crest 1 + crest 2 + crest 3 + crest 4. Also, the combination is a type of encoded base and you need to decode it
+
+ii. crest 2:
+GVFWK5KHK5WTGTCILE4DKY3DNN4GQQRTM5AVCTKE
+Hint 1: Crest 2 has been encoded tw
+ice
+Hint 2: Crest 2 contanis 18 letters
+Note: You need to collect all 4 crests, combine and decode to reavel another path
+The combination should be crest 1 + crest 2 + crest 3 + crest 4. Also, the combination is a type of encoded base and you need to decode it
+
+iii. REBECCA	there is a shield key inside the dining room. The html page is called the_great_shield_key
+
+shield_key{48a7a9227cd7eb89f0a062590798cbac}
+
+7. i. 
+crest 4:
+gSUERauVpvKzRpyPpuYz66JDmRTbJubaoArM6CAQsnVwte6zF9J4GGYyun3k5qM9ma4s
+Hint 1: Crest 2 has been encoded twice
+Hint 2: Crest 2 contanis 17 characters
+Note: You need to collect all 4 crests, combine and decode to reavel another path
+The combination should be crest 1 + crest 2 + crest 3 + crest 4. Also, the combination is a type of encoded base and you need to decode it
+
+ii. crest 3:
+MDAxMTAxMTAgMDAxMTAwMTEgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTAwMTEgMDAxMDAwMDAgMDAxMTAxMDAgMDExMDAxMDAgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTAxMTAgMDAxMDAwMDAgMDAxMTAxMDAgMDAxMTEwMDEgMDAxMDAwMDAgMDAxMTAxMDAgMDAxMTEwMDAgMDAxMDAwMDAgMDAxMTAxMTAgMDExMDAwMTEgMDAxMDAwMDAgMDAxMTAxMTEgMDAxMTAxMTAgMDAxMDAwMDAgMDAxMTAxMTAgMDAxMTAxMDAgMDAxMDAwMDAgMDAxMTAxMDEgMDAxMTAxMTAgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTEwMDEgMDAxMDAwMDAgMDAxMTAxMTAgMDExMDAwMDEgMDAxMDAwMDAgMDAxMTAxMDEgMDAxMTEwMDEgMDAxMDAwMDAgMDAxMTAxMDEgMDAxMTAxMTEgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTAxMDEgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTAwMDAgMDAxMDAwMDAgMDAxMTAxMDEgMDAxMTEwMDAgMDAxMDAwMDAgMDAxMTAwMTEgMDAxMTAwMTAgMDAxMDAwMDAgMDAxMTAxMTAgMDAxMTEwMDA=
+Hint 1: Crest 3 has been encoded three times
+Hint 2: Crest 3 contanis 19 letters
+Note: You need to collect all 4 crests, combine and decode to reavel another path
+The combination should be crest 1 + crest 2 + crest 3 + crest 4. Also, the combination is a type of encoded base and you need to decode it
+
+iii. FTP User: hunter, FTP Password: you_cant_hide_forever
+
+8. i. 
+Key 1: cGxhbnQ0Ml9jYw
+Key2: 5fYmVfZGVzdHJveV9
+Key3: 3aXRoX3Zqb2x0
+- Amalgamate all 3 to get encrypted file password, CyberChef Magic Depth 3
+-(Encrypted File Password) Result snippet: plant42_can_be_destroy_with_vjolt
+
+- Complete Encryption: 
+RlRQIHVzZXI6Gh1bnRlciwgRlRQIHBhc3M6IHlvdV9jYW50X2hpZGVfZm9yZXZlcg=-
+
+ii. sudo in using CyberChef Base64 on keys 1-4, and cat out the following command in ftp linux terminal:
+"gpg -d helmet_key.txt.gpg"
+
+, and voila... 
+
+- helmet_key{458493193501d2b94bbab2e727f8db4b}
+
+9. i. Enrico Stars Bravo Leader
+ii. MO_DISK1: wpbwbxr wpkzg pltwnhro, txrks_xfqsxrd_bvv_fy_rvmexa_ajk (from )-> 
+    MO_DISK2: albert 
+
+iii. SSH_password: T_virus_rules
+
+10. Study Room: Helmet Key injected -> Downloading doom.tar.gz 
+i. 
+- SSH Username: umbrella_guest
+ii. weasker login password, stars_members_are_my_guinea_pig 

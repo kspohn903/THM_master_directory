@@ -1,0 +1,16 @@
+TryHackMe Committed: 
+
+cd ../
+ls -al
+python3 -m http-server
+unzip commited.zip
+wget https://raw.githubusercontent.com/internetwache/GitTools/master/Extractor/extractor.sh
+cd ./extract
+grep -R -e "flag"
+----------------------------------------------------------------------------------------
+1-3a8cc16f919b8ac43651d68dceacbb28ebb9b625/main.py:    password="flag{a489a9dbf8eb9d37c6e0cc1a92cda17b}" # Password Goes Here
+1-3a8cc16f919b8ac43651d68dceacbb28ebb9b625/main.py:    password="flag{a489a9dbf8eb9d37c6e0cc1a92cda17b}", #password Goes here
+1-3a8cc16f919b8ac43651d68dceacbb28ebb9b625/main.py:    password="flag{a489a9dbf8eb9d37c6e0cc1a92cda17b}",
+------------------------------------------------------------------------------------------------------------------
+
+Flag: flag{a489a9dbf8eb9d37c6e0cc1a92cda17b} 

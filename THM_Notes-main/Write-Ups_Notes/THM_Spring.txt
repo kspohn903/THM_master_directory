@@ -1,0 +1,18 @@
+--------------------------------------------------------------------------------------------------------------------------
+Spring 
+
+1.
+ Curl Requests, change cwd directories, 'nc  -nlvp 9001', and find/cat out the following:
+  i. "find / -name 'foothold.txt' 2>/dev/null"
+  ii. "cat /opt/foothold.txt" 
+      - THM{dont_expose_.git_to_internet}
+ 
+
+ 2. 
+ johnsmith:PrettyS3cureAccountPassword123.
+  "su - johnsmith" from 'nobody@spring:$' , then dump out 'user.txt':
+  -  THM{this_is_still_password_reuse}
+  
+ 3. Third Flag...    
+ ---------------------------------------------------------------------------------------------------------
+

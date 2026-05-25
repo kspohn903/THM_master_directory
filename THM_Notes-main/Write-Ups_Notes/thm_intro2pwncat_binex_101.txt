@@ -1,0 +1,18 @@
+1. 
+pwn 101
+
+Hello!, I am going to shopping.
+My mom told me to buy some ingredients.
+Ummm.. But I have low memory capacity, So I forgot most of them.
+Anyway, she is preparing Briyani for lunch, Can you help me to buy those items 
+:D
+
+Type the required ingredients to make briyani:  Nah bruh, you lied me :(
+She did Tomato rice instead of briyani :/
+
+Thanks, Here's a small gift for you <3 
+
+"/bin/sh"
+
+2. 
+ELF > 

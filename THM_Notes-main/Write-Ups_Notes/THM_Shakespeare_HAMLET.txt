@@ -1,0 +1,11 @@
+Shakespeare THM HAMLET: ----------------------------------------------------
+----------------------------------------------------------------------------
+http://<AttackIPv4Address>:8080/
+- login page 
+- userName = "ghost"; unknown password aotm... 
+- Test passwords from the following: 
+  
+ghost: vnsanctified
+ophelia: KEQehFDWwuQbMbKW <- ftp password ophelia only... 
+
+-----------------------------------------------------------------------------

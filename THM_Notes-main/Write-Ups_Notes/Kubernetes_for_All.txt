@@ -1,0 +1,7 @@
+root@johnny:/home/vagrant# k0s kubectl get secret
+NAME              TYPE              DATA         AGE
+default-token-nhwb5  kubernetes.io/service-account-token 3 87d
+k8s.authentication Opaque          1             87d
+
+id: EEhNe311c190aGVyZV8kc19ub18kZWNyZXR9
+kind: Secret

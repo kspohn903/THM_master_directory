@@ -1,0 +1,10 @@
+----------------------
+Plotted TMS: 
+user: 77927510d5edacea1f9e86602f1fbadb
+root: 53f85e2da3e874426fa059040a9bdcab
+
+--------------Oh My Web Server ------------------------------------------------------------------------
+
+root-root(dockerenv): THM{7f147ef1f36da9ae29529890a1b6011f}
+root-user(access privesc to dump /root/user.txt flag): 
+THM{eacffefe1d2aafcc15e70dc2f07f7ac1}

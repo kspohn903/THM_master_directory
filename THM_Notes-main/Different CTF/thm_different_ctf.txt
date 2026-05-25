@@ -1,0 +1,51 @@
+Different CTF ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+URL: https://chaudhary1337.github.io/p/tryhackme-different-ctf-writeup/
+
+┌──(kali㉿kali)-[/tmp]
+└─$ stegseek -wl wordlist.txt ant.jpg
+StegSeek 0.6 - https://github.com/RickdeJager/StegSeek
+
+[i] Found passphrase: "123adana{sorry, the rest was so tasty ... }"
+[i] Original filename: "user-pass-ftp.txt".
+[i] Extracting to "ant.jpg.out".
+
+
+┌──(kali㉿kali)-[/tmp]
+└─$ cat ant.jpg.out
+RlRQLUxPR0{hidden ... }
+ 
+Use to perform steghide command "steghide --extract --stegofile [...antFileName]" 
+- Base64 ftp credentials 
+
+----------------- wp-config.php file contents --------------------------------------------------------
+define( 'DB_NAME', 'phpmyadmin1' );
+
+/** MySQL database username */
+define( 'DB_USER', '{I hid this ;) }' );
+
+/** MySQL database password */
+define( 'DB_PASSWORD', '{oooo noice}' );
+
+/** MySQL hostname */
+define( 'DB_HOST', 'localhost' ); 
+ 
+ 
+ Pull relevant hash credentials from phpmyadmin -----------------------------------------------------
+ 
+ 0----------------------------------------------------------------------------------------------------
+ $ hashcat -m {mode} hash.txt /usr/share/wordlists/rockyou.txt --quiet
+{hash}:{password :D }
+------------------------------------------------------------------------------------------------------
+hakanbey01: 123adana{mmm tasty}
+
+
+------------------------------------------------------------------------------------------------------
+TL;DR
+--------------------------------------------------------------------------------
+
+-hakanbey01
+
+-warzone, inadana
+
+-root:Go0odJo0BbBro0o

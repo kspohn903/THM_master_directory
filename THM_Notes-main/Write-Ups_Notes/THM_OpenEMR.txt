@@ -1,0 +1,17 @@
+
+----------------------------------------------------------------------------------------------------------------
+OpenEMR---------------------------------------------------------------------------------------------------------
+
+<Attack_IPv4_Address>:8890/portal/setup.php
+driver = mysqli_mod
+host = <Attack_IPv4_Address>
+user = openemr
+database = openemr
+table prefix = gacl 'Testing database connection...'
+
+Successes on all then,... 
+php.ini file "located in '/etc/php/7.4/apache2/php.ini' "
+
+init OpenEMR User Login: (username: password) = ("admin": "KeyboardD@2525")
+
+'basedomainURIHostPortCombo/portal/interface/login/login.php?site=bleszilly'

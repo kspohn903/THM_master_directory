@@ -1,0 +1,4 @@
+Git & Crumpets ---------------------------------------------------------------------------------------
+
+username: withcream@example.com
+password: &lt;THE_FOUND_PASSWORD_FROM_ABOVE&gt;

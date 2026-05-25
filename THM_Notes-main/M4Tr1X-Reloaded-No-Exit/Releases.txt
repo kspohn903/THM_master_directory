@@ -1,0 +1,21 @@
+17/01/21:
+SSH-TOTP alpha 1.0 is working good but I have not correctly configured the virtual time simulator on the server yet.
+ 
+21/01/21:
+SSH-TOTP alpha 1.1 is working perfectly. I plan to test it later against the hardware tokens i programmed.
+ 
+25/01/21:
+SSH-TOTP alpha 1.1 is working. However, I have yet to configure the virtual time simulator on the server.
+ 
+27/01/21:
+Virtual Time simulator is fully setup with 5 sources of time which the admins can choose from. I have randomly selected 3 sources of time for  testing the algorithm and it is working good. 
+ 
+29/01/21:
+SSH-TOTP alpha 1.4 is still undergoing development. Its dependency module named ‘Virtual Time simulator’ has been experiencing issues of 1 second delays.
+ 
+05/02/21:
+SSH-TOTP alpha 1.4 device failure with NodeMCU device. Reverting to using Arduino boards later. Currently, I will use a python script to simulate the OTP generation. The 1 second delay issue still exists but is not a major issue of concern until version 2
+ 
+08/02/21:
+ntp_syncer.py developed to automate the ntp synchronisation procedure. I discovered a 1.5 second delay for clients after synchronisation for slow connections. Therefore, I will temporarily 
+revert to using the time units of day, hours, and minutes as opposed to the previously desired time units of hours, minutes, seconds and microseconds.

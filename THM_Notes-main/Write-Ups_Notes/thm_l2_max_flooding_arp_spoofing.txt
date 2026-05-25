@@ -1,0 +1,14 @@
+THM PrintNightmare:
+
+Admin Flag 1: THM{SiGBQPMkSvejvmQNEL}
+
+Task 6: 
+C:\Windows\System32\spool\drivers\x64\3\New\svch0st.dll,2021-08-13 17:33:40.673
+
+Task 7:
+i. WIN-1O0UJBNP9G
+ii. printnightmare.local
+iii. lowprivlarry
+iv. letmein.dll
+v. 10.10.124.236
+vi. \\10.10.124.236\sharez

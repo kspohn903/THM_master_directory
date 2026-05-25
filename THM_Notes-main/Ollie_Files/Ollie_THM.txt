@@ -1,0 +1,37 @@
+Ollie TryHackMe
+
+/wit ~/CTF/THM/Ollie
+nano etc/hosts
+-> Convert AttackIPv4 to ollieshouse.thm on port 1337
+
+-> nc ollieshouse.thm 1337
+
+username: "admin"
+password: "OllieUnixMontgomery!"
+
+run 
+    "./> { nmap | rustscan} -A -a -oN --ulimit 5000 rustscan_all.txt"
+OR "./> nmap -sVC -p- <AttackIPv4Address> -oN nmap-<AttackIPv4Address>.txt"
+
+Ports 
+22 (ssh/tcp openssh public key not supported... )
+80/tcp open http ... Apache version of httpd Ubuntu (2.4.41)
+1337/tcp open waste?
+
+db config file 
+$db['propertyName'] = '';
+{
+'host' : "localhost",
+'user': "phpipam_ollie",
+'pass': 'IamDah1337estHackerDog!',
+'name': 'phpipam',
+'port': 3306
+}
+
+ALTERNATATE ACCESS 0day account 2 db: 
+/etc/hosts -> <AttackIPv4Address> ollie.thm 
+ollie.thm/index.php?page=login
+
+$wfuzz -c -L --hc 404 -w /opt/SecLists/Discovery/Web-Content/common.txt http://ollie.thm/FUZZ/ | tee recon/wfuzz-common.txt
+
+

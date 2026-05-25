@@ -1,0 +1,13 @@
+0x41haz.0x41haz
+hexedit [...fileName]
+file [...fileName]
+r2 [...fileName]
+  [0x00001080] > aaa; s main; pdf;
+  
+./[...fileName]
+
+binary_password: "2@@25$gfsT&@L"
+
+
+  
+ 

@@ -1,0 +1,6 @@
+Fusion Corp: 
+https://github.com/munazzir/Tryhackme-Writeup/blob/8f932083e5bfc64d308aec07a7c2238aa87eb770/Fusion-Corp.md
+
+USER 1 FLAG: THM{c105b6fb249741b89432fada8218f4ef}
+USER 2 FLAG: THM{b4aee2db2901514e28db4242e047612e}
+USER 3 FLAG: THM{f72988e57bfc1deeebf2115e10464d15}

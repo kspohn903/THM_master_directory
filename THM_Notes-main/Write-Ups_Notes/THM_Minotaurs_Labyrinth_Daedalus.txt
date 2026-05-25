@@ -1,0 +1,28 @@
+--------------------------------------------------------------------------------------------------
+------------------------ Minotaur's Labyrinth ----------------------------------------------------
+
+<AttackIPv4Address>/login.html
+(UserName: Password)(g2e55kh4ck5r: Daedalus)
+
+Hash Files Decrypted md5 hash "Free Password Hash Cracker"
+Eurycliedes: greeklover
+Menekrates: greeksalad
+Philostratos: nickthegreek
+Daedalus: "Unknown"
+M!n0taur: aminotauro (admin)
+Cerberos: 
+Chiron:
+Centaurus: 
+
+Login using (User Name, Password) = (M!n0taur: aminotauro)
+
+localhost, labyrinth, root, ""
+
+https://www.youtube.com/watch?v=_JvBcNb6Q1o
+
+email=Daedalus&password=g2e55kh4ck5r
+
+Flag 1 (FTP Flag): fl4g{tHa75_TH3_$7Ar7_ftPFLA9}
+Flag 2 (WEB M!n0taur Flag): fla6{7H@Ts_tHe_Dat48as3_F149}
+User Flag: fla9{5upeR_secr37_uSEr_flaG}
+Root Flag: fL4G{YoU_ROOT3d_1T_coN9ra7$}
